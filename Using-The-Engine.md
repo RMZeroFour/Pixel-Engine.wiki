@@ -32,3 +32,5 @@ public class MyGame : Game
 	}
 }
 ```
+
+Please Note - The Engine has to be used in x86 or x64 compilation mode, instead of AnyCPU, since DirectX does not support it.
