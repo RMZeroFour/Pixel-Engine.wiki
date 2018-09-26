@@ -7,5 +7,6 @@ I will be also providing some examples, both from Javidx9's videos, and my own i
 
 Here I'll be documenting the internal functions, and how to use it.
 
-Setting up the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Setting-Up-The-Engine
-Using the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Using-The-Engine.
+1. Setting up the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Setting-Up-The-Engine
+
+2. Using the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Using-The-Engine.
