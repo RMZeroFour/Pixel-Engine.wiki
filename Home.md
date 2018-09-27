@@ -10,3 +10,5 @@ Here I'll be documenting the internal functions, and how to use it.
 1. Setting up the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Setting-Up-The-Engine
 
 2. Using the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Using-The-Engine.
+
+2. The Pixel Type -> https://github.com/DevChrome/Pixel-Engine/wiki/The-Pixel-Type.
