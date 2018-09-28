@@ -7,10 +7,10 @@ I will be also providing some examples, both from Javidx9's videos, and my own i
 
 Here I'll be documenting the internal functions, and how to use it.
 
-1. Setting up the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Setting-Up-The-Engine
+1. [Setting Up The Engine](https://github.com/DevChrome/Pixel-Engine/wiki/Setting-Up-The-Engine)
 
-2. Using the engine -> https://github.com/DevChrome/Pixel-Engine/wiki/Using-The-Engine.
+2. [Using The Engine](https://github.com/DevChrome/Pixel-Engine/wiki/Using-The-Engine)
 
-3. The Pixel Type -> https://github.com/DevChrome/Pixel-Engine/wiki/The-Pixel-Type.
+3. [The Pixel Type](https://github.com/DevChrome/Pixel-Engine/wiki/The-Pixel-Type)
 
-4. The Point Type -> https://github.com/DevChrome/Pixel-Engine/wiki/The-Point-Type.
+4. [The Point Type](https://github.com/DevChrome/Pixel-Engine/wiki/The-Point-Type)
