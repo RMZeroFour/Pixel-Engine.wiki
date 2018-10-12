@@ -3,16 +3,7 @@
 The pixel struct in the game engine represents a color more than a pixel. It can be sent to various drawing routines in the Game class.
 
 ## Fields:
-1. White : Pixel - (255, 255, 255).
-2. Grey : Pixel - (192, 192, 192).
-3. Red : Pixel - (255, 0, 0).
-4. Yellow : Pixel - (255, 255, 0).
-5. Green : Pixel - (0, 255, 0).
-6. Cyan : Pixel - (0, 255, 255).
-7. Blue : Pixel - (0, 0, 255).
-8. Magenta : Pixel - (255, 0, 255).
-9. Black : Pixel - (0, 0, 0).
-10. Empty : Pixel - (0, 0, 0, 0).
+1. Empty : Pixel - (0, 0, 0, 0).
 
 ## Properties:
 1. R : byte - The Red value of the color.
@@ -28,6 +19,8 @@ The pixel struct in the game engine represents a color more than a pixel. It can
 ## Operations
 1. == : Boolean - Compares R, G, B and A values of two pixels to be same.
 2. != : Boolean - Compares R, G, B and A values of two pixels to be different.
+3. Presets : Pixel - Converts a Preset to a Pixel.
 
 ## Subtypes:
 1. Mode : Enum - Set the PixelMode of the Game class to one of these for different drawing behaviour.
+2. Presets : Enum - These presets are implicitly convertible to Pixel types. Use them as predefined Pixels.
