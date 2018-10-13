@@ -5,12 +5,6 @@ It's not cross-platform, at least yet, because DirectX is Windows-only, but can 
 
 I will be also providing some examples, both from Javidx9's videos, and my own ideas, in a separate examples folder, so that you can get to using it easily.
 
-Here I'll be documenting the internal functions, and how to use it.
+Go to the [Documentation](https://github.com/DevChrome/Pixel-Engine/wiki/Documentation) to check the features.
 
-1. [Setting Up The Engine](https://github.com/DevChrome/Pixel-Engine/wiki/Setting-Up-The-Engine)
-
-2. [Using The Engine](https://github.com/DevChrome/Pixel-Engine/wiki/Using-The-Engine)
-
-3. [The Pixel Type](https://github.com/DevChrome/Pixel-Engine/wiki/The-Pixel-Type)
-
-4. [The Point Type](https://github.com/DevChrome/Pixel-Engine/wiki/The-Point-Type)
+Visit the [Tutorials](https://github.com/DevChrome/Pixel-Engine/wiki/Tutorials) for code samples.
