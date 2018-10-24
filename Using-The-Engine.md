@@ -28,7 +28,7 @@ public class MyGame : Game
 	public override void OnUpdate(TimeSpan elapsed)
 	{
 		// Use the clear function with a color to clear the screen
-		Clear(Pixel.Yellow);
+		Clear(Pixel.Presets.Yellow);
 	}
 }
 ```
