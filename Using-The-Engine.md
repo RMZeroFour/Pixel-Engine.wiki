@@ -21,7 +21,7 @@ public class MyGame : Game
 
 	// Optionally use the constructor to set a value to the AppName property
 	// AppName is the text of the window
-	// If you don't assign it, it
+	// If you don't assign it, it is defaulted to the class name
 	public MyGame() => AppName = "Hello World!";
 
 	// Override the OnUpdate function to handle the update frame logic
