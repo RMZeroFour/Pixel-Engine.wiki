@@ -10,6 +10,7 @@ The pixel struct in the game engine represents a color more than a pixel. It can
 2. G : byte - The Green value of the color.
 3. B : byte - The Blue value of the color.
 4. A : byte - The Alpha value of the color.
+5. PixelPresets (Static) : Pixel[] - The Presets enum as a pixel array.
 
 ## Functions:
 1. Pixel(byte r, byte g, byte b, byte a = 255) : Constructor - Assigns the values to R, G, B and A respectively.
