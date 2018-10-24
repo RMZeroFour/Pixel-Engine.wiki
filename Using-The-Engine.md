@@ -19,8 +19,8 @@ public class MyGame : Game
 		p.Start();
 	}
 
-	// Optionally use the constructor to set a value to the AppName property
-	// AppName is the text of the window
+	// Set a value to the AppName property
+	// It sets the text of the window
 	// If you don't assign it, it is defaulted to the class name
 	public MyGame() => AppName = "Hello World!";
 
