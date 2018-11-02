@@ -1,10 +1,9 @@
 # Welcome to the Pixel-Engine wiki!
 
-The Pixel-Engine is a simple graphics engine and game loop library made with DirectX, using C# and Visual Studio.
-It's not cross-platform, at least yet, because DirectX is Windows-only, but can help you focus on your development rather than display and input and other stuff.
+The Pixel-Engine is a simple graphics engine and game loop library made with OpenGL (formerly DirectX), using C# and Visual Studio.
 
-I will be also providing some examples, both from Javidx9's videos, and my own ideas, in a separate examples folder, so that you can get to using it easily.
+It's not cross-platform, at least yet, but it can help you focus on your development rather than display and input and other stuff.
 
-Go to the [Documentation](https://github.com/DevChrome/Pixel-Engine/wiki/Documentation) to check the features.
+I will be also providing some examples, both from Javidx9's videos, and my own ideas, in a separate [Examples](https://github.com/DevChrome/Pixel-Engine/tree/master/Examples) folder, so that you can get to using it easily.
 
-Visit the [Tutorials](https://github.com/DevChrome/Pixel-Engine/wiki/Tutorials) for code samples.
+You can grab the library for this from the [Libraries](https://github.com/DevChrome/Pixel-Engine/tree/master/Libraries) folder, which you can add to your projects easily.
